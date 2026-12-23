@@ -24,13 +24,13 @@ Distance to the MRT station is the most important factor (about 57% of Random Fo
 
 ## Visualizations
 ### Correlation heatmap
-![Correlation heatmap](images/real_estate_1.png)
+![Correlation heatmap](real_estate_1.png)
 
 ### Price vs distance to MRT
-![Price vs distance to MRT](images/real_estate_2.png)
+![Price vs distance to MRT](real_estate_2.png)
 
 ### Feature importance
-![Feature importance](images/real_estate_3.png)
+![Feature importance](real_estate_3.png)
 
 ## How to run
 ```bash
